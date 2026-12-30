@@ -1,0 +1,18 @@
+{
+	"node": "@costnative/n8n-nodes-costnative.costnativeTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Analytics", "Finance & Accounting"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/costnative/n8n-nodes-costnative?tab=readme-ov-file#credential"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/costnative/n8n-nodes-costnative?tab=readme-ov-file#costnative-trigger"
+			}
+		]
+	}
+}
