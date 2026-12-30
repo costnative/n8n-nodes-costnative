@@ -1,0 +1,10 @@
+{
+  "secret": "whsec_golden_delivery",
+  "headers": {
+    "webhook-id": "delivery-0192a3b4c5d67e8f9a0b1c2d3e4f5a6b",
+    "webhook-timestamp": "1792398600",
+    "webhook-signature": "v1,oCVwcXdTCqoT4w7KYYIpLLT2pZlJNWFSCgWey62wOV8=",
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "body": "{\"type\":\"savings_finding_status\",\"schemaVersion\":1,\"subject\":\"Finding accepted: Rightsize db-prod-1\",\"content\":\"Rightsize db-prod-1 was accepted. It\\u0027s worth EUR 412.50 a month \\u0026 starts today.\",\"htmlContent\":\"\\u003Cp\\u003ERightsize db-prod-1 was accepted. It\\u0027s worth EUR 412.50 a month \\u0026 starts today.\\u003C/p\\u003E\",\"timestamp\":\"2026-10-19T08:30:00.0000000Z\",\"notificationChannelId\":\"app_KlsefE89a0qcjQ4fKjtMXQ\",\"deliveryId\":\"delivery-0192a3b4c5d67e8f9a0b1c2d3e4f5a6b\",\"eventId\":\"evt_fioMX0Gdg0um4nHE2LMPlQ\",\"occurredAt\":\"2026-10-19T08:29:58.1234560Z\",\"isTest\":false,\"data\":{\"savingsFindingId\":\"sav_PSwbCgAAAECAAAAAAAAAAQ\",\"workspaceId\":\"wsp_HjovbVxLbk2PcBEiM0RVZg\",\"title\":\"Rightsize db-prod-1\",\"status\":\"accepted\",\"previousStatus\":\"open\",\"estimatedMonthlySaving\":\"412.50000000\",\"currency\":\"EUR\",\"changedAt\":\"2026-10-19T08:29:58Z\",\"resourceId\":\"arn:aws:rds:eu-central-1:111122223333:db:db-prod-1\",\"accountId\":\"111122223333\",\"region\":\"eu-central-1\",\"type\":\"rightsizing\",\"recommendationType\":\"rightsize\",\"provider\":\"aws\",\"ownerName\":\"Platform\",\"ownerSegmentName\":\"Shop\"},\"links\":{\"console\":\"https://app.costnative.com/savings?finding=sav_PSwbCgAAAECAAAAAAAAAAQ\\u0026ws=wsp_HjovbVxLbk2PcBEiM0RVZg\",\"api\":\"https://api.costnative.com/v1/savings-findings/sav_PSwbCgAAAECAAAAAAAAAAQ\"}}"
+}
